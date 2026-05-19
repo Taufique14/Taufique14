@@ -11,7 +11,7 @@ A passionate **Data Scientist & AI Engineer** specialized in Machine Learning, G
 
 ### 🛠️ Tech Stack
 * **Languages:** Python, SQL
-* **Data Science:** Numpy, Pandas, Matplotlib, Seaborn
+* **Data Science:** Numpy, Pandas, Matplotlib, Seaborn 
 * **AI/Machine Learning:** XGBoost, Scikit-learn, PyTorch, Hugging Face, SHAP, Heistgradientboosting
 * **Data Engineering & BI:** MongoDB, Power BI, Pandas, NumPy, BeautifulSoup, Playwright
 
